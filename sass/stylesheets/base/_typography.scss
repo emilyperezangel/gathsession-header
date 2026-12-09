@@ -1,0 +1,50 @@
+@use "../abstracts";
+
+/**
+ * Basic typography style for copy text
+ */
+body {
+  color: abstracts.$text-color;
+  font: normal 125% / 1.4 abstracts.$text-font-stack;
+}
+
+.header {
+  &__nav {
+    font-size: 12px;
+    font-weight: 400;
+    a {
+      color: abstracts.$mid-grey;
+    }
+    &-home {
+      color: abstracts.$text-color !important;
+    }
+  }
+}
+
+.main {
+  &__title {
+    font-family: abstracts.$title-font;
+    font-size: 56px;
+    font-weight: 600;
+    line-height: normal;
+    font-style: normal;
+  }
+  &__description {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 26px;
+  }
+  &__buttons {
+    font-size: 12px;
+    a {
+      color: abstracts.$text-color;
+    }
+  }
+
+  &__service {
+    &-title {
+      font-size: 12px;
+    }
+  }
+}

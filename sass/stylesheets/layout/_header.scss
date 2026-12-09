@@ -1,0 +1,48 @@
+// -----------------------------------------------------------------------------
+// This file contains all styles related to the header of the site/application.
+// -----------------------------------------------------------------------------
+@use "../abstracts";
+@use "sass:map";
+
+.header {
+  padding-top: 30px;
+  padding-bottom: 50px;
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  &__logo {
+    img {
+      width: 160px;
+    }
+  }
+  &__nav {
+    padding-right: 80px;
+    ul {
+      @include abstracts.reset-list();
+      display: flex;
+      justify-content: space-between;
+      gap: 35px;
+
+      a {
+        &:hover {
+          color: abstracts.$brand-color;
+        }
+      }
+    }
+
+    &-home {
+      position: relative;
+      &::after {
+        content: "";
+        position: absolute;
+        background-color: abstracts.$brand-color;
+        height: 3px;
+        width: 50%;
+        right: 18px;
+        top: 22px;
+      }
+    }
+  }
+}

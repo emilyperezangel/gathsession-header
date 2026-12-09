@@ -1,0 +1,86 @@
+// -----------------------------------------------------------------------------
+// This file contains styles that are specific to the home page.
+// -----------------------------------------------------------------------------
+@use "../abstracts";
+@use "sass:map";
+
+.main {
+  display: flex;
+  justify-content: space-between;
+
+  &__content {
+    width: 50%;
+  }
+
+  &__title {
+    .break {
+      display: block;
+    }
+    margin-bottom: 0;
+  }
+
+  &__description {
+    width: 80%;
+    opacity: 0.5;
+  }
+
+  &__buttons {
+    ul {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      @include abstracts.reset-list();
+    }
+    width: 50%;
+    padding-bottom: 70px;
+  }
+
+  &__button_get-started {
+    @include abstracts.button();
+  }
+
+  &__button_learn-more {
+    text-decoration: underline;
+    position: relative;
+    &::after {
+      content: "";
+      display: inline-block;
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      left: 68px;
+      top: -5px;
+      background-image: url(/img/arrow-icon.svg);
+      background-size: contain;
+      background-repeat: no-repeat;
+    }
+    &:hover {
+      color: abstracts.$brand-color;
+    }
+  }
+
+  &__services {
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 90px;
+  }
+
+  &__service {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 10px;
+
+    &-icon {
+      img {
+        width: 40px;
+      }
+    }
+
+    &-title {
+      width: 50%;
+      padding-bottom: 5px;
+    }
+  }
+}

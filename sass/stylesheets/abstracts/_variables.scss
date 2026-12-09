@@ -1,0 +1,50 @@
+// -----------------------------------------------------------------------------
+// This file contains all application-wide Sass variables.
+// -----------------------------------------------------------------------------
+
+/// Regular font family
+/// @type List
+$text-font-stack: "Poppins", sans-serif !default;
+
+/// Title font family
+/// @type List
+$title-font: "Merriweather", serif !default;
+
+/// Copy text color
+/// @type Color
+$text-color: #fff !default;
+
+/// Main brand color
+/// @type Color
+$brand-color: rgba(219, 42, 107, 1) !default;
+
+/// Light grey
+/// @type Color
+$light-grey: rgb(237, 237, 237) !default;
+
+/// Medium grey
+/// @type Color
+$mid-grey: rgba(171, 171, 171, 1) !default;
+
+/// Dark grey
+/// @type Color
+$dark-grey: rgba(43, 45, 56, 1) !default;
+
+/// Container's maximum width
+/// @type Length
+$max-width: 1180px !default;
+
+/// Breakpoints map
+/// @prop {String} keys - Keys are identifiers mapped to a given length
+/// @prop {Map} values - Values are actual breakpoints expressed in pixels
+$breakpoints: (
+  "small": 320px,
+  "medium": 768px,
+  "large": 1024px,
+) !default;
+
+/// Relative or absolute URL where all assets are served from
+/// @type String
+/// @example scss - When using a CDN
+///   $base-url: 'https://cdn.example.com/assets/';
+$base-url: "/assets/" !default;
